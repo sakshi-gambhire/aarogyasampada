@@ -1,11 +1,10 @@
 import HeroSlider from "../components/HeroSlider";
 import FloatingCall from "../components/FloatingCall";
 import HelpSection from "../components/HelpSection";
-import Packages from "../components/Packages";
 import LifestylePackages from "../components/LifestylePackages";
 import HealthBanner from "../components/HealthBanner";
 import HealthCategories from "../components/HealthCategories";
-import MostBookedTests from "../components/MostBookedTests";
+import HealthInsights from "../components/HealthInsights";
 import SampleCollectionBanner from "../components/SampleCollectionBanner";
 import BodyOrgans from "../components/BodyOrgans";
 import WomenPackages from "../components/WomenPackages";
@@ -14,18 +13,18 @@ import Process from "../components/Process";
 import Experience from "../components/Experience";
 import Blogs from "../components/Blogs";
 import Testimonials from "../components/Testimonials";
-
+import PreventiveCare from "../components/PreventiveCare";
 const Home = () => {
   return (
     <>
       <HeroSlider />
       <FloatingCall />
       <HelpSection />
-      <Packages />
       <HealthBanner />
       <LifestylePackages />
       <HealthCategories />
-      <MostBookedTests />
+      <PreventiveCare />
+    <HealthInsights />
       <SampleCollectionBanner />
       <BodyOrgans />
       <WomenPackages />
