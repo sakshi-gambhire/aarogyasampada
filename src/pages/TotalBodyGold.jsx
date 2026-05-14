@@ -4,10 +4,12 @@ import { allPackages } from "../data/allPackagesList";
 import Dropdown from "../components/Dropdown";
 import PackageSlider from "../components/PackageSlider";
 import BookingModal from "../components/BookingModal";
+import { useParams } from "react-router-dom";
 
 export default function TotalBodyGold() {
   const [showAll, setShowAll] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const { id } = useParams();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#eef8f1] via-[#e3f4ea] to-[#d7efdf]">
@@ -130,7 +132,7 @@ export default function TotalBodyGold() {
         />
       </div>
 
-      <BookingModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      <BookingModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}  packageId={id}  packageName={totalBodyGold.name}  />
     </div>
   );
 }

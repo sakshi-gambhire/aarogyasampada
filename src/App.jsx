@@ -30,18 +30,33 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/reports" element={<Reports />} />
-        <Route path="/reports" element={<Reports />} />
-        <Route path="/aarogyaplus" element={<AarogyaPlus />} />
-<Route path="/aarogyastar" element={<AarogyaStar />} />
-<Route path="/dilsuraksha" element={<DilSuraksha />} />
-<Route path="/garbhadharan" element={<GarbhaDharan />} />
-<Route path="/kishorarogya" element={<KishorAarogya />} />
-<Route path="/mulshastrakriya" element={<MulShastrakriya />} />
-<Route path="/streearogya" element={<StreeArogya />} />
-<Route path="/sudhrudhsansar" element={<SudhrudhSansar />} />
-<Route path="/sugarcontrol" element={<SugarControl />} />
-<Route path="/surakshitprawas" element={<SurakshitPrawas />} />
-<Route path="/totalbodygold" element={<TotalBodyGold />} />
+        {/* <Route path="/reports" element={<Reports />} /> */}
+        {/* <Route path="/aarogyaplus" element={<AarogyaPlus />} />
+        <Route path="/aarogyastar" element={<AarogyaStar />} />
+        <Route path="/dilsuraksha" element={<DilSuraksha />} />
+        <Route path="/garbhadharan" element={<GarbhaDharan />} />
+        <Route path="/kishorarogya" element={<KishorAarogya />} />
+        <Route path="/mulshastrakriya" element={<MulShastrakriya />} />
+        <Route path="/streearogya" element={<StreeArogya />} />
+        <Route path="/sudhrudhsansar" element={<SudhrudhSansar />} />
+        <Route path="/sugarcontrol" element={<SugarControl />} />
+        <Route path="/surakshitprawas" element={<SurakshitPrawas />} />
+        <Route path="/totalbodygold" element={<TotalBodyGold />} /> */}
+
+
+        <Route path="/aarogyaplus/:id" element={<AarogyaPlus />} />
+        <Route path="/aarogyastar/:id" element={<AarogyaStar />} />
+        <Route path="/dilsuraksha/:id" element={<DilSuraksha />} />
+        <Route path="/garbhadharan/:id" element={<GarbhaDharan />} />
+        <Route path="/kishorarogya/:id" element={<KishorAarogya />} />
+        <Route path="/mulshastrakriya/:id" element={<MulShastrakriya />} />
+        <Route path="/streearogya/:id" element={<StreeArogya />} />
+        <Route path="/sudhrudhsansar/:id" element={<SudhrudhSansar />} />
+        <Route path="/sugarcontrol/:id" element={<SugarControl />} />
+        <Route path="/surakshitprawas/:id" element={<SurakshitPrawas />} />
+        <Route path="/totalbodygold/:id" element={<TotalBodyGold />} />
+
+
       </Routes>
 
       <Footer />

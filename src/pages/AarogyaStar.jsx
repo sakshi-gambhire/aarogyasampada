@@ -5,10 +5,13 @@ import Dropdown from "../components/Dropdown";
 import PackageSlider from "../components/PackageSlider";
 import BookingModal from "../components/BookingModal";
 
+import { useParams } from "react-router-dom";
+
+
 export default function AarogyaStart() {
   const [showAll, setShowAll] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
-
+const { id } = useParams();
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#eef8f1] via-[#e3f4ea] to-[#d7efdf]">
 
@@ -56,9 +59,9 @@ export default function AarogyaStart() {
                 ))}
               </div>
 
-              <button onClick={() => setIsModalOpen(true)} className="bg-green-600 text-white px-6 py-2 rounded-lg shadow hover:bg-green-700 hover:scale-105 transition">
+              {/* <button onClick={() => setIsModalOpen(true)} className="bg-green-600 text-white px-6 py-2 rounded-lg shadow hover:bg-green-700 hover:scale-105 transition">
                 Book Appointment
-              </button>
+              </button> */}
             </div>
 
             {/* IMAGE */}
@@ -129,7 +132,7 @@ export default function AarogyaStart() {
         />
       </div>
 
-      <BookingModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      <BookingModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} packageId={id}  packageName={aarogyaStart.name}  />
     </div>
   );
 }

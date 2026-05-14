@@ -5,11 +5,14 @@ import { allPackages } from "../data/allPackagesList";
 import Dropdown from "../components/Dropdown";
 import PackageSlider from "../components/PackageSlider";
 import BookingModal from "../components/BookingModal"; // ✅ added
+import { useParams } from "react-router-dom";
+
 
 export default function KishorAarogya() {
   const [showAll, setShowAll] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false); // ✅ added
   const navigate = useNavigate();
+  const { id } = useParams();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#eef8f1] via-[#e3f4ea] to-[#d7efdf]">
@@ -129,7 +132,11 @@ export default function KishorAarogya() {
       <BookingModal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
+        packageId={id}  
+        packageName={kishorAarogya.name} 
       />
+
+      
     </div>
   );
 }

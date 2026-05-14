@@ -4,10 +4,12 @@ import { allPackages } from "../data/allPackagesList";
 import Dropdown from "../components/Dropdown";
 import PackageSlider from "../components/PackageSlider";
 import BookingModal from "../components/BookingModal"; // ✅ ADD
+import { useParams } from "react-router-dom";
 
 export default function StreeAarogya() {
   const [showAll, setShowAll] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false); // ✅ ADD
+  const { id } = useParams();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#eef8f1] via-[#eaf7f0] to-[#dff2e6]">
@@ -138,6 +140,8 @@ export default function StreeAarogya() {
       <BookingModal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
+        packageId={id}  
+        packageName={streeAarogya.name} 
       />
     </div>
   );

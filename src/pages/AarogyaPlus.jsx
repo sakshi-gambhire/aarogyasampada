@@ -5,7 +5,12 @@ import Dropdown from "../components/Dropdown";
 import PackageSlider from "../components/PackageSlider";
 import BookingModal from "../components/BookingModal";
 
+import { useParams } from "react-router-dom";
+
+
 export default function AarogyaPlus() {
+
+  const { id } = useParams();
   const [showAll, setShowAll] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -119,7 +124,7 @@ export default function AarogyaPlus() {
         />
       </div>
 
-      <BookingModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      <BookingModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} packageId={id}  packageName={aarogyaPlus.name} />
     </div>
   );
 }

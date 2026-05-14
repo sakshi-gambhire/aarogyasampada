@@ -3,11 +3,11 @@ import t1 from "../assets/t1.png";
 
 const Process = () => {
   return (
-    <div className="bg-lightgreen py-20">
+    <div className="bg-lightgreen py-20 px-20">
 
       {/* TITLE */}
       <div className="mb-16">
-        <p className="text-sm text-primary bg-lightgreen inline-block px-4 py-1 rounded-full">
+        <p className="text-sm text-primary bg-lightgreen inline-block py-1 rounded-full">
           OUR PROCESS
         </p>
 

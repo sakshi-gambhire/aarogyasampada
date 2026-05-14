@@ -27,7 +27,7 @@ const blogs = [
 
 const Blogs = () => {
   return (
-    <div className="bg-gradient-to-b from-lightgreen to-white py-20">  {/* ✅ added padding only */}
+    <div className="bg-gradient-to-b from-lightgreen to-white py-20 px-20">  {/* ✅ added padding only */}
 
       {/* HEADER */}
       <div className="flex justify-between items-center mb-12">
