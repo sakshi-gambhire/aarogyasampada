@@ -1,6 +1,8 @@
 import women from "../assets/women.jpg";
-
+import { useState } from "react";
+import BookingModal from "./BookingModal";
 const HealthBanner = () => {
+  const [openModal, setOpenModal] = useState(false);
   return (
     <div className="px-24 mt-10">
       
@@ -31,14 +33,25 @@ const HealthBanner = () => {
           </p>
 
           {/* BUTTON */}
-          <button className="mt-5 bg-primary text-white px-6 py-2 rounded-xl hover:bg-accentgreen transition">
-            Book Your Test
-          </button>
-
+          <button
+  onClick={() => setOpenModal(true)}
+  className="bg-primary text-white px-8 py-4 rounded-2xl hover:scale-105 transition duration-300 shadow-lg hover:shadow-xl"
+>
+  Book Your Test
+</button>
+ {/* ADD THIS HERE */}
+    <BookingModal
+      isOpen={openModal}
+      onClose={() => setOpenModal(false)}
+      packageId={1}
+      packageName="Health Checkup"
+    />
         </div>
 
       </div>
-
+{openModal && (
+  <BookingModal closeModal={() => setOpenModal(false)} />
+)}
     </div>
   );
 };

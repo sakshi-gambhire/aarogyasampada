@@ -41,9 +41,7 @@ const WomenPackages = () => {
           </h2>
         </div>
 
-        <button className="px-6 py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition">
-          View All
-        </button>
+        
       </div>
 
       {/* CARDS */}
@@ -76,10 +74,7 @@ const WomenPackages = () => {
                 {item.subtitle}
               </p>
 
-              {/* BUTTON */}
-              <button className="mt-3 px-4 py-1.5 bg-white text-primary rounded-full text-sm font-medium  hover:bg-primary hover:text-white transition">
-                Explore →
-              </button>
+              
 
             </div>
 

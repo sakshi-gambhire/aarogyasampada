@@ -17,9 +17,6 @@ const Footer = () => {
             home sample collection, and fast reports with expert care.
           </p>
 
-<button className="bg-white text-primary px-5 py-2 rounded-full hover:bg-lightgreen transition duration-300">
-              Book Test →
-          </button>
         </div>
 
         {/* QUICK LINKS */}

@@ -36,10 +36,7 @@ const SampleCollectionBanner = () => {
             </span>
           </div>
 
-          {/* CTA */}
-          <button className="mt-6 bg-primary text-white px-6 py-3 rounded-xl hover:bg-accentgreen transition shadow-lg">
-            Book Home Collection
-          </button>
+          
         </motion.div>
 
         {/* RIGHT IMAGE */}

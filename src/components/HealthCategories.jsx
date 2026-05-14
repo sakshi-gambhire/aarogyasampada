@@ -85,8 +85,7 @@ const HealthCategories = () => {
       <div className="absolute bottom-4 left-4 text-white">
         <h3 className="text-lg font-semibold">{item.title}</h3>
 
-<button className="mt-2 text-sm bg-white text-primary px-3 py-1 rounded-lg hover:bg-primary hover:text-white transition">          Explore
-        </button>
+
       </div>
     </motion.div>
   ))}

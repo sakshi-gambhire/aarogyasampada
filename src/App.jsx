@@ -5,7 +5,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Reports from "./pages/Reports";
-
+import Packages from "./pages/Packages";
 // Components
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -56,7 +56,7 @@ function App() {
         <Route path="/surakshitprawas/:id" element={<SurakshitPrawas />} />
         <Route path="/totalbodygold/:id" element={<TotalBodyGold />} />
 
-
+          <Route path="/packages" element={<Packages />} />
       </Routes>
 
       <Footer />

@@ -55,8 +55,7 @@ const BodyOrgans = () => {
 
       {/* BUTTON */}
       <div className="mt-12">
-<button className="px-8 py-3 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition duration-300 shadow-sm hover:shadow-md">          View All
-        </button>
+
       </div>
 
     </div>

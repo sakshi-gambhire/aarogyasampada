@@ -1,22 +1,56 @@
 import { motion } from "framer-motion";
-
+import { useNavigate } from "react-router-dom";
 import pic1 from "../assets/packages/pic1.jpg";
 import pic2 from "../assets/packages/pic2.jpg";
 import pic3 from "../assets/packages/pic3.jpg";
-import pic4 from "../assets/packages/pic4.jpg";
+import pic4 from "../assets/packages/pic4.avif";
 import pic5 from "../assets/packages/pic5.jpg";
-import pic6 from "../assets/packages/pic6.jpg";
-
+import pic6 from "../assets/packages/pic6.avif";
 const packages = [
-  { title: "Aarogya Start", img: pic1, tag: "Basic Care" },
-  { title: "Aarogya Plus", img: pic2, tag: "Advanced" },
-  { title: "Dil Suraksha", img: pic3, tag: "Cardiac" },
-  { title: "Sugar Control", img: pic4, tag: "Diabetes" },
-  { title: "Total Body Gold", img: pic5, tag: "Premium" },
-  { title: "Stree Aarogya", img: pic6, tag: "Women" },
-];
+  {
+    title: "Aarogya Start",
+    img: pic1,
+    tag: "Basic Care",
+    path: "/aarogyastar/101",
+  },
 
+  {
+    title: "Aarogya Plus",
+    img: pic2,
+    tag: "Advanced",
+    path: "/aarogyaplus/102",
+  },
+
+  {
+    title: "Dil Suraksha",
+    img: pic3,
+    tag: "Cardiac",
+    path: "/dilsuraksha/103",
+  },
+
+  {
+    title: "Sugar Control",
+    img: pic4,
+    tag: "Diabetes",
+    path: "/sugarcontrol/104",
+  },
+
+  {
+    title: "Total Body Gold",
+    img: pic5,
+    tag: "Premium",
+    path: "/totalbodygold/105",
+  },
+
+  {
+    title: "Stree Aarogya",
+    img: pic6,
+    tag: "Women",
+    path: "/streearogya/106",
+  },
+];
 const LifestylePackages = () => {
+  const navigate = useNavigate();
   return (
     <div className="px-24 py-16 bg-gradient-to-b from-lightgreen to-white">
 
@@ -31,14 +65,19 @@ const LifestylePackages = () => {
       </div>
 
       {/* GRID */}
-      <div className="grid grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
 
         {packages.map((item, index) => (
           <motion.div
-            key={index}
-            whileHover={{ scale: 1.05, y: -8 }}
-            className="relative rounded-3xl overflow-hidden shadow-md cursor-pointer group"
-          >
+  key={index}
+  onClick={() => navigate(item.path)}
+  whileHover={{
+    scale: 1.03,
+    y: -10,
+    transition: { duration: 0.3 },
+  }}
+  className="relative rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl cursor-pointer group transition duration-500"
+>
 
             {/* IMAGE */}
             <img
@@ -70,11 +109,17 @@ const LifestylePackages = () => {
 
       </div>
 
-      {/* BUTTON */}
-      <div className="text-center mt-12">
-<button className="border border-primary text-primary px-8 py-3 rounded-xl hover:bg-primary hover:text-white transition">          View All Packages
-        </button>
-      </div>
+     {/* BUTTON */}
+<div className="text-center mt-14">
+
+  <button
+    onClick={() => navigate("/packages")}
+    className="border border-primary text-primary px-8 py-3 rounded-xl hover:bg-primary hover:text-white transition duration-300 hover:scale-105"
+  >
+    Explore All Packages
+  </button>
+
+</div>
 
     </div>
   );

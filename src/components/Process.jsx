@@ -37,7 +37,7 @@ const Process = () => {
 
             <div className="w-[2px] h-16 bg-softgreen"></div>
 
-            <div className="w-12 h-12 flex items-center justify-center bg-pink-100 rounded-full text-pink-600 text-xl hover:scale-110 transition">
+            <div className="w-12 h-12 flex items-center justify-center bg-lightgreen rounded-full text-primary text-xl hover:scale-110 transition">
               <IoHomeOutline />
             </div>
 

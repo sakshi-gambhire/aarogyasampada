@@ -257,7 +257,7 @@ import {
 } from "react-icons/io5";
 
 import { FaWhatsapp } from "react-icons/fa";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useState } from "react";
 
 import logo from "../assets/arogyasampada_logo.png";
@@ -447,14 +447,18 @@ const packages = [
         <div className="flex items-center gap-14 text-[17px] font-semibold text-gray-700">
 
           {/* HOME */}
-          <Link
-            to="/"
-            className="relative group transition duration-300 hover:text-primary hover:scale-105"
-          >
-            Home
+      <NavLink
+  to="/"
+  className={({ isActive }) =>
+    `relative group transition duration-300 hover:text-primary hover:scale-105 ${
+      isActive ? "text-primary" : "text-gray-700"
+    }`
+  }
+>
+  Home
 
-            <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
-          </Link>
+  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
+</NavLink>
 
           {/* HEALTH PACKAGES */}
           <div className="relative group">
@@ -520,34 +524,46 @@ const packages = [
           </div>
 
           {/* ABOUT */}
-          <Link
-            to="/about"
-            className="relative group transition duration-300 hover:text-primary hover:scale-105"
-          >
-            About Us
+       <NavLink
+  to="/about"
+  className={({ isActive }) =>
+    `relative group transition duration-300 hover:text-primary hover:scale-105 ${
+      isActive ? "text-primary" : "text-gray-700"
+    }`
+  }
+>
+  About Us
 
-            <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
-          </Link>
+  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
+</NavLink>
 
           {/* CONTACT */}
-          <Link
-            to="/contact"
-            className="relative group transition duration-300 hover:text-primary hover:scale-105"
-          >
-            Contact Us
+       <NavLink
+  to="/contact"
+  className={({ isActive }) =>
+    `relative group transition duration-300 hover:text-primary hover:scale-105 ${
+      isActive ? "text-primary" : "text-gray-700"
+    }`
+  }
+>
+  Contact Us
 
-            <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
-          </Link>
+  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
+</NavLink>
 
           {/* REPORTS */}
-          <Link
-            to="/reports"
-            className="relative group transition duration-300 hover:text-primary hover:scale-105"
-          >
-            Download Report
+        <NavLink
+  to="/reports"
+  className={({ isActive }) =>
+    `relative group transition duration-300 hover:text-primary hover:scale-105 ${
+      isActive ? "text-primary" : "text-gray-700"
+    }`
+  }
+>
+  Download Report
 
-            <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
-          </Link>
+  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
+</NavLink>
 
         </div>
       </div>
